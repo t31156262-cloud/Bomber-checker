@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bomber Checking Website</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        input[type="text"] { padding: 8px; width: 200px; }
+        button { padding: 8px 15px; background-color: #4CAF50; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+        #result { margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Bomber Checking Website</h1> <!-- Changed this line -->
+    <input type="text" id="phoneNumber" placeholder="Enter phone number">
+    <button onclick="checkNumber()">Check</button>
+    <div id="result"></div>
+
+    <script>
+        function checkNumber() {
+            const inputNumber = document.getElementById('phoneNumber').value;
+            const resultDiv = document.getElementById('result');
+
+            if (inputNumber === "7717419304") {
+                resultDiv.innerHTML = `
+                    <p>Atteck:</p>
+                    <p>1. 9455369535</p>
+                    <p>2. 7380906020</p>
+                    <p>3. 8847493451</p>
+                    <p>Thanks for checking</p>
+                `;
+            } else {
+                resultDiv.textContent = "Not detected";
+            }
+        }
+    </script>
+</body>
+</html>
